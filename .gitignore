@@ -1,0 +1,6 @@
+# ops-jsonl-cut (craft-dev-drake) local ignores
+Thumbs.db
+.DS_Store
+.env.*.local
+.direnv/
+target/
